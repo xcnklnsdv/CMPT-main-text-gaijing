@@ -1,0 +1,55 @@
+pretrain: /home/stu_a/BIKE-main/exps/k400/ViT-B/16/8f/k400-vit-b-16-f8.pt
+resume:
+seed: 1024
+data:
+    dataset: hmdb51
+    modality: iframe
+    num_segments: 16
+    seg_length: 1
+    batch_size: 32
+    workers: 4
+    num_classes: 51
+    image_tmpl: 'image_{:06d}.jpg'
+    train_root: '/home/fuh/dataset/hmdb51/mpeg4_videos'
+    val_root: '/home/fuh/dataset/hmdb51/mpeg4_videos'
+    train_list: '/home/fuh/dataset/hmdb51/HMDB51_lmdb/annotation_file/hmdb51_train.txt'
+    val_list: '/home/fuh/dataset/hmdb51/HMDB51_lmdb/annotation_file/hmdb51_test.txt'
+    label_list: 'lists/hmdb51/hmdb51_labels.csv'
+    # 新添加的LMDB路径配置
+    iframe_db_path: "/home/fuh/dataset/hmdb51/HMDB51_lmdb/hmdb51_compressed_frames.lmdb"
+    mv_db_path: "/home/fuh/dataset/hmdb51/HMDB51_lmdb/hmdb51_compressed_mvs.lmdb"
+    res_db_path: "/home/fuh/dataset/hmdb51/HMDB51_lmdb/hmdb51_compressed_residuals.lmdb"
+    input_size: 224
+    random_shift: True
+    output_path: exps
+prompt:
+    n_ctx: 2
+    ctx_init: "a photo of a"
+    prompt_depth: 9
+network:
+    arch: ViT-B/16
+    init: True
+    tm: False
+    drop_out: 0.0 
+    emb_dropout: 0.0 
+    sim_header: Transf
+    interaction: VCS
+    joint_st: False
+    drop: 0      
+    fix_text: True  
+    fix_video: True     
+solver:
+    type: cosine
+    epochs: 30
+    start_epoch: 0
+    optim: adamw
+    lr: 5.e-5
+    lr_warmup_step: 5
+    weight_decay: 0.2
+    loss_type: NCE
+    evaluate: False
+    clip_ratio: 0.1
+    grad_accumulation_steps: 1
+logging:
+    print_freq: 10
+    eval_freq: 2

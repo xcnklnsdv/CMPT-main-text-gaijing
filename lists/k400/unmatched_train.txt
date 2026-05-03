@@ -1,0 +1,15 @@
+train_256/biking_through_snow/ART85XFzk_8_000050_000060.mp4 biking_through_snow 22
+train_256/bouncing_on_trampoline/gSjHCbS_u0Y_000058_000068.mp4 bouncing_on_trampoline 30
+train_256/building_cabinet/jQPSzhKkk-g_000028_000038.mp4 building_cabinet 38
+train_256/bungee_jumping/2GUEBShKpQ0_000090_000100.mp4 bungee_jumping 40
+train_256/eating_cake/4MxZMWptmeg_000069_000079.mp4 eating_cake 110
+train_256/eating_cake/5V75OcSj-9A_000072_000082.mp4 eating_cake 110
+train_256/eating_cake/-_MFAjItBBE_000225_000235.mp4 eating_cake 110
+train_256/eating_cake/4mnnAWp42cg_000232_000242.mp4 eating_cake 110
+train_256/eating_cake/5GNA1wOpfPk_000216_000226.mp4 eating_cake 110
+train_256/hula_hooping/3h7NZ-YH3bM_000000_000010.mp4 hula_hooping 159
+train_256/playing_tennis/Wv_uJYbPRYM_000107_000117.mp4 playing_tennis 246
+train_256/skateboarding/3HfzGNQsxw0_000098_000108.mp4 skateboarding 306
+train_256/skateboarding/0WB1oIfjA2o_000057_000067.mp4 skateboarding 306
+train_256/skateboarding/dDnDR3yqS7M_000026_000036.mp4 skateboarding 306
+train_256/snorkeling/up5nrTK597M_000388_000398.mp4 snorkeling 321
